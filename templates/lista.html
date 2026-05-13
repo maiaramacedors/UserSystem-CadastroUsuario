@@ -1,0 +1,90 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerencias Usuários</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+
+  <body class="pagina-lista d-flex flex-column">
+    <!--footer fixo-->
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow fixed-top">
+      <div class="container">
+        <h1 class="navbar-brand d-flex align-items-center gap-2">
+          <img
+            src="/static/logo2.png"
+            width="40
+"
+          />UserSystem
+        </h1>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('home') }}">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('cadastro') }}">Cadastro</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{{ url_for('listar') }}">Lista</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <br /><br />
+    <div class="container mt-5">
+      <h2 class="mb-4">Pessoas Cadastradas</h2>
+
+      <table class="table table-striped">
+        <thead class="table-dark">
+          <tr>
+            <th>Nome</th>
+            <th>E-mail</th>
+            <th>Telefone</th>
+            <th>Endereço</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {% for cliente in clientes %}
+          <tr>
+            <td>{{ cliente.nome }}</td>
+            <td>{{ cliente.email }}</td>
+            <td>{{ cliente.telefone }}</td>
+            <td>{{ cliente.endereco }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </body>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+</html>
+
+<!--Maiara-->
+<footer class="text-center mt-auto pb-3">
+  <p>
+    UserSystem • Projeto acadêmico desenvolvido em Python, Flask e Bootstrap
+  </p>
+</footer>

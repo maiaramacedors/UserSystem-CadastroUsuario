@@ -1,0 +1,120 @@
+body {
+  background-color: black;
+  margin: 0;
+}
+
+/*cor parte superior */
+nav {
+  background-color: rgb(243, 242, 246);
+}
+#menu {
+  margin-right: 18rem;
+}
+
+/*botão superior home*/
+li {
+  padding-right: 10px;
+  padding-left: 10px;
+  background-color: rgb(17, 5, 75);
+  margin-left: 30px;
+  border-radius: 10px;
+}
+
+#formulario {
+  margin-top: 8rem;
+  margin-left: 25rem;
+  width: 500px;
+  padding: 20px;
+  background-color: rgb(17, 17, 17);
+  border: 1px;
+  border-color: white;
+  border-style: solid;
+  border-radius: 10px;
+}
+h2 {
+  color: white;
+  text-decoration: underline;
+}
+label {
+  color: white;
+}
+#botao-cadastro {
+  margin-top: 2rem;
+}
+li:hover {
+  background-color: rgb(98, 90, 176);
+  transition: 1s;
+}
+
+#introducao {
+  margin-top: 4rem;
+  background-color: rgb(20, 20, 20);
+  width: 500px;
+  margin-left: 43rem;
+  color: white;
+  height: 380px;
+  border: 2px;
+  border-style: solid;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+/*maiara*/
+
+/*rodapé*/
+footer {
+  color: white;
+  margin-top: 2rem;
+}
+
+.logo-navbar {
+  width: auto;
+}
+
+.home-left {
+  position: absolute;
+  left: 140px;
+  top: 130px;
+  color: white;
+  text-align: center;
+}
+
+/*tamanho do logo*/
+.logo-home {
+  width: 170px;
+  margin-bottom: 20px;
+}
+
+/*tamanho do bem vindo*/
+.home-left h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.home-left p {
+  font-size: 22px;
+  width: 400px;
+}
+
+.home-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* texto dos botões superiores */
+.nav-link {
+  color: white !important;
+}
+
+/* nome UserSystem */
+.navbar-brand {
+  color: rgb(17, 5, 75) !important;
+  font-weight: bold;
+}
+
+/*footer lista.html*/
+.pagina-lista {
+  min-height: 100vh;
+}
